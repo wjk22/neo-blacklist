@@ -48,4 +48,8 @@ Only the big names make this list. Small, focused open-source projects built by 
 **Complexity must earn its place.**
  
 *Pull requests welcome. Appeals unlikely. :P*
+
+## License
+
+[CC BY 4.0](LICENSE): share and adapt it freely, just name where it came from.
  
