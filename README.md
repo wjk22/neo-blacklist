@@ -7,11 +7,13 @@ An unapologetically opinionated list of technologies we avoid when building and 
 | Software / Technology | Why we avoid it |
 | :--- | :--- |
 | **Node.js** | We prefer compiled binaries and small dependency trees over sprawling npm installations, transitive dependencies and runtime management. A small utility should not need a small universe of packages. |
+| **Java** | For our own standalone applications and services, we prefer lean native binaries over a JVM dependency, additional runtime management and a larger memory footprint. Platform-required tooling is a separate matter. |
 | **React + Angular** | For our applications, framework abstractions, build pipelines and frontend dependency churn often add more complexity than value. We prefer straightforward, maintainable interfaces. |
 | **Electron** | Shipping a browser runtime with every desktop application is not our idea of efficiency. We prefer native clients with modest memory and disk footprints. |
 | **Amazon AWS** | Proprietary service dependencies, complex billing and cloud lock-in make long-term costs and migrations harder to predict. We prefer infrastructure we own or can move. |
 | **Microsoft Azure** | Too many layers of service configuration, licensing and vendor-specific integrations for our preferred architecture. We want sovereignty, portability and predictable costs. |
-| **VMware vSphere / vCenter (and Broadcom)** | Licensing uncertainty, commercial dependencies and heavy management overhead make open virtualization alternatives more attractive to us. |
+| **VMware vSphere / vCenter** | Licensing uncertainty, commercial dependencies and heavy management overhead make open virtualization alternatives more attractive to us. |
+| **Broadcom** | We avoid tying critical infrastructure to vendor-controlled licensing, subscriptions and commercial terms that can change beyond our control. We prefer open alternatives, predictable costs and the freedom to migrate. |
 | **TeamViewer** | We want control over our remote-access infrastructure, authentication, deployment and costs rather than depending on a proprietary remote-access ecosystem. |
 | **AnyDesk** | Another proprietary remote-access dependency when we can build and operate a native alternative designed around our own workflows and security requirements. |
 | **Nano** | Not our editor of choice. We prefer a consistent, powerful keyboard-driven editing workflow. Yes, even our text editors have to survive the selection process. |
