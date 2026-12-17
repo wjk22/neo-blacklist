@@ -43,6 +43,12 @@ An unapologetically opinionated list of technologies we avoid when building and 
 - Open standards, documented protocols and explicit security boundaries.
 - Infrastructure we understand, control and can operate ourselves.
 - Software that is easy to install, easy to maintain and actually enjoyable to use.
+## Putting our principles into practice
+
+Our [Neo Tools website](https://neo.sn-s.net/) is a practical example of the approach above: its own page footer reports **0 cookies, 0 trackers and 0 npm packages**. A website can be useful, attractive and multilingual without turning into a dependency maze.
+
+Read the [web edition of the Neo Blacklist](https://neo.sn-s.net/neo-blacklist/), too.
+
 ## Small projects
  
 Only the big names make this list. Small, focused open-source projects built by one person or a handful of people get our praise, not a row here, even when we choose differently. Someone who ships something in their spare time has already done more than most.
